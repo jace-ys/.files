@@ -1,3 +1,4 @@
+cask "antigravity"
 cask "alt-tab"
 cask "cursor"
 cask "docker-desktop"
